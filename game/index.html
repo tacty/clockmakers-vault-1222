@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Clockmaker's Vault — Escape Room</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+  <header>
+    <div class="title">🕰 THE CLOCKMAKER'S VAULT</div>
+    <div class="hud"><span id="timer">⏱ 10:00</span><span id="locks">🔒🔒🔒 0/3 locks</span>
+    <button id="hintBtn">💡 Hint</button><button id="resetBtn">↺ Restart</button></div>
+  </header>
+  <main>
+    <section id="room" aria-label="One locked workshop room">
+      <canvas id="scene" width="880" height="560"></canvas>
+      <div id="toast"></div>
+      <div id="overlay"></div>
+    </section>
+    <aside>
+      <h2>🎒 Inventory</h2><div id="inventory"></div>
+      <h2>📓 Clue notebook</h2><div id="notebook">Click glowing objects in the room.<br>Three locks stand between you and dawn.</div>
+      <h2>🔐 Locks</h2><ul id="lockList">
+        <li id="lock-drawer">🔒 Desk drawer — brass keyhole</li>
+        <li id="lock-safe">🔒 Wall safe — 4-digit keypad</li>
+        <li id="lock-door">🔒 Vault door — 3-dial combination</li></ul>
+      <div id="panel"></div>
+    </aside>
+  </main>
+  <footer>Mouse: inspect &amp; use items · Select an inventory item, then click where to use it · H = hint</footer>
+</div>
+<script src="js/config.js"></script><script src="js/audio.js"></script>
+<script src="js/render.js"></script><script src="js/puzzles.js"></script><script src="js/main.js"></script>
+</body></html>
